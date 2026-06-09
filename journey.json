@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "FYP: Fork Your Path",
+    "author": "You",
+    "version": "1.0",
+    "updated": "2026-06-08"
+  },
+  "entries": [
+    {
+      "id": "entry_001_startup_fail",
+      "timestamp": "2024-01-15T09:00:00Z",
+      "type": "dead_end",
+      "title": "SaaS Startup Launch - $200k Burned",
+      "context": "Built a project management tool for freelancers. 6 months of development, $200k in runway. Thought product-market fit was there.",
+      "reasoning": "Everyone on Twitter was asking for this. We validated through ~30 interviews. Seemed solid.",
+      "outcome": "0 paying customers after 3 months live. Target audience didn't actually have the problem we solved. They had a workflow, however janky.",
+      "lessons": [
+        "Validation interviews don't predict spending behavior",
+        "Scratching your own itch scales. Scratching others' itches doesn't.",
+        "Talk to 500 potential customers. If fewer than 5% would pay month 1, pivot."
+      ],
+      "verified": true,
+      "tags": ["startup", "failure", "product-market-fit", "capital", "sunk-cost"]
+    },
+    {
+      "id": "entry_002_indie_win",
+      "timestamp": "2024-06-20T14:30:00Z",
+      "type": "breakthrough",
+      "title": "First $10k MRR - CLI Tool for Developers",
+      "context": "After startup failure, built a small CLI tool for debugging database queries. Rough MVP in 2 weeks. Posted on HN and ProductHunt.",
+      "reasoning": "Zero expectations. Just scratched my own pain. Minimal marketing.",
+      "outcome": "$10k MRR within 4 months. Organic growth. Still maintaining it 18 months later.",
+      "lessons": [
+        "Markets reward specificity, not breadth",
+        "Your first customer should feel like you built this specifically for them",
+        "The best product validation is: people pay before you ask"
+      ],
+      "verified": true,
+      "tags": ["indie-hacking", "success", "product-led-growth", "execution"]
+    },
+    {
+      "id": "entry_003_pivot_ai",
+      "timestamp": "2025-03-10T11:15:00Z",
+      "type": "pivot",
+      "title": "Pivoted CLI to AI-Powered Code Assistant",
+      "context": "CLI tool hit a ceiling at $15k MRR. Market consolidating. Started experimenting with integrating LLMs. Users asked for it.",
+      "reasoning": "Demand signal from existing user base. They were already using ChatGPT alongside my tool. Natural expansion.",
+      "outcome": "New product line. MRR increased to $28k. Retention improved. Users now use the tool 3x more often.",
+      "lessons": [
+        "Pivots aren't failures if they're rooted in customer behavior",
+        "Double down on existing trust. Your users will tell you where to go.",
+        "AI features aren't a panacea—they amplify existing value propositions"
+      ],
+      "verified": true,
+      "tags": ["pivot", "ai-integration", "customer-research", "growth"]
+    },
+    {
+      "id": "entry_004_team_scaling",
+      "timestamp": "2025-11-05T08:45:00Z",
+      "type": "entry",
+      "title": "First Hire - The Hardest Part",
+      "context": "Bootstrapped to $28k MRR solo. Wanted to scale. Hired first developer. First week was chaos.",
+      "reasoning": "Needed to free up time from maintenance to build new features. Thought onboarding would take 2 weeks.",
+      "outcome": "Took 6 weeks. Lost $8k in productivity. But Month 2, they shipped features I never would have. MRR grew to $35k.",
+      "lessons": [
+        "Hire when you're 70% full, not 110% burnt",
+        "First hire's cost is 50% higher than calculation suggests",
+        "A mediocre hire that ships > you trying to do everything"
+      ],
+      "verified": true,
+      "tags": ["team", "hiring", "scaling", "bootstrapping"]
+    },
+    {
+      "id": "entry_005_market_timing",
+      "timestamp": "2025-05-22T16:20:00Z",
+      "type": "exit",
+      "title": "Turned Down $4M Acquisition Offer",
+      "context": "18 months into business. Larger company approached with acquisition offer. Full team, $35k MRR, predictable growth.",
+      "reasoning": "Money looked good. But we were just hitting our stride. Market tailwinds. Team was firing.",
+      "outcome": "Declined. Continued bootstrapped. 12 months later? $120k MRR. That offer would've been the wrong move.",
+      "lessons": [
+        "Acquisition value is backwards-looking. Growth is forward-looking.",
+        "If you're questioning the offer, the answer is no.",
+        "The best negotiating position is not needing to negotiate"
+      ],
+      "verified": true,
+      "tags": ["business-decisions", "growth", "capital", "timing"]
+    }
+  ]
+}

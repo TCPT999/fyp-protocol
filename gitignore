@@ -1,0 +1,17 @@
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.env
+
+# Node (if you ever add build tools)
+node_modules/
+dist/
+build/
+
+# Backup files
+*.backup
+*.bak

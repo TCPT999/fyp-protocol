@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FYP: Fork Your Path</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title glitch" data-text="FYP: FORK YOUR PATH">FYP: FORK YOUR PATH</h1>
+                <p class="subtitle">Don't Follow. Fork.</p>
+                <div class="meta-info">
+                    <span id="entry-count">Loading...</span>
+                    <span class="divider">/</span>
+                    <span id="status-indicator" class="status-online">● ONLINE</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- MAIN GRID -->
+        <div class="main-grid">
+            <!-- TIMELINE (LEFT) -->
+            <section class="timeline-section">
+                <div class="section-header">
+                    <span class="section-label">KNOWLEDGE_MAP</span>
+                    <span class="section-count" id="timeline-count">0</span>
+                </div>
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    <div id="timeline" class="timeline"></div>
+                </div>
+            </section>
+
+            <!-- TERMINAL PANEL (RIGHT) -->
+            <section class="terminal-section">
+                <div class="section-header">
+                    <span class="section-label">DATA_TERMINAL</span>
+                    <span class="section-close" id="close-terminal">×</span>
+                </div>
+                <div id="terminal-content" class="terminal-content">
+                    <div class="terminal-placeholder">
+                        <p>[ Click a node to begin ]</p>
+                        <p class="hint">or load <span class="code">journey.json</span> to populate</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>Built on Truth. Forked on GitHub.</p>
+                <a href="https://github.com/your-username/fyp-protocol/fork" class="fork-button" target="_blank">
+                    FORK THIS MAP
+                </a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- TEMPLATE FOR ENTRY DETAILS -->
+    <template id="entry-template">
+        <div class="entry-details">
+            <div class="entry-header">
+                <div class="entry-title-section">
+                    <h2 class="entry-title"></h2>
+                    <span class="entry-type-badge"></span>
+                </div>
+                <span class="entry-date"></span>
+            </div>
+
+            <div class="entry-section">
+                <div class="entry-label">CONTEXT</div>
+                <p class="entry-text"></p>
+            </div>
+
+            <div class="entry-section">
+                <div class="entry-label">REASONING</div>
+                <p class="entry-text"></p>
+            </div>
+
+            <div class="entry-section">
+                <div class="entry-label">OUTCOME</div>
+                <p class="entry-text"></p>
+            </div>
+
+            <div class="entry-section" id="lessons-section" style="display: none;">
+                <div class="entry-label">LESSONS</div>
+                <ul class="lessons-list"></ul>
+            </div>
+
+            <div class="entry-section">
+                <div class="entry-label">METADATA</div>
+                <div class="metadata">
+                    <div class="meta-item">
+                        <span class="meta-key">ID:</span>
+                        <span class="meta-value entry-id"></span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-key">VERIFIED:</span>
+                        <span class="meta-value entry-verified"></span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-key">TAGS:</span>
+                        <span class="meta-value entry-tags"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <script src="script.js"></script>
+</body>
+</html>
